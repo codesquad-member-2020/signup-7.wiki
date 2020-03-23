@@ -1,7 +1,8 @@
 ## 그라운드 룰
-* 매일 오전 11시 오늘 계획 공유(slack)
+* 매일 오전 11시 오늘 계획 공유
+    * 슬랙으로 공유
 * 매일 오후 7시 오늘 진행 상황 공유
-    * README.md에 업로드(docs 브랜치를 통해서!!)
+    * 위키에 업로드
 
 ## 브랜치 관리 규칙
 * master : 배포용 브랜치
@@ -25,8 +26,14 @@
 * chore: Regular code maintenance.[You can also use emogjis to represent commit types]
 
 ## iOS 개발 진행상황
-[]
+[바로가기][ios-dev]
+
 ## FE 개발 진행상황
-[]
+[바로가기][fe-dev]
+
 ## BE 개발 진행상황
-[]
+[바로가기][be-dev]
+
+[ios-dev]: https://github.com/codesquad-memeber-2020/signup-7/wiki/iOS-개발-진행상황
+[fe-dev]: https://github.com/codesquad-memeber-2020/signup-7/wiki/FE-개발-진행상황
+[be-dev]: https://github.com/codesquad-memeber-2020/signup-7/wiki/BE-개발-진행상황
